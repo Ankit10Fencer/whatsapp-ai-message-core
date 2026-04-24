@@ -1,0 +1,5 @@
+Flask>=2.0
+openrouter_chatbot
+requests
+playwright
+asyncio

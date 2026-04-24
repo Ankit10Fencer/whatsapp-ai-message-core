@@ -1,0 +1,4 @@
+AI Message Core
+
+An offline WhatsApp automation system built with asynchronous processing for fast and efficient message handling. The system runs locally and processes incoming WhatsApp messages without relying on cloud-based automation. It uses the MiniMax 2.5 AI model through OpenRouter only for generating intelligent replies based on trained data, ensuring responses remain aligned with predefined business knowledge and custom conversation flows. Designed for scalable communication, the system supports automated customer interactions, quick response handling, personalized messaging, and seamless workflow integration for businesses and support operations.
+

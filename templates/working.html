@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Working</title>
+    <style>
+      body { font-family: Arial, sans-serif; background: #f7f7fb; color: #333; padding: 2rem; }
+      .card { background: white; padding: 1.5rem; border-radius: 8px; max-width: 400px; margin: auto; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+      a { color: #007bff; }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Working</h1>
+      <img src="static/{{image}}" onerror="handleError(this)" onload="handleLoad(this)" alt="Description of image">
+      <p>Your request is being processed on /working.</p>
+      <p><a href="{{ url_for('index') }}">Back</a></p>
+    </div>
+    
+<script>
+  function handleLoad(img) {
+    console.log("Image loaded successfully:", img.src);
+    // Add logic here (e.g., remove a loading spinner)
+  }
+
+  function handleError(img) {
+    console.error("Image failed to load:", img.src);
+    // Add logic here (e.g., display a placeholder image)
+    img.src = "static/{{image}}"; 
+  }
+</script>
+  </body>
+</html>
